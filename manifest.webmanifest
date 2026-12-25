@@ -1,0 +1,21 @@
+{
+  "name": "魔法公主与智慧城堡",
+  "short_name": "魔法公主",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff8fc",
+  "theme_color": "#f6ddec",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

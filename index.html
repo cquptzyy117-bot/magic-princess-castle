@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6ddec"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="魔法公主城堡">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<title>魔法公主与智慧城堡</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div><small>FAIRY TALE LEARNING WORLD</small><h1>🏰 魔法公主与智慧城堡</h1><p>小公主，今天去探险吗？</p></div><div class="stars">⭐ <b id="stars">0</b></div></header>
+<section class="hero"><div class="castle">🏰</div><h2>欢迎来到魔法王国</h2><p>收集知识宝石，唤醒沉睡的城堡！</p><div class="progress"><span id="progress"></span></div><small id="progressText">0 / 4 颗魔法宝石</small></section>
+<section class="worlds">
+<button data-world="han"><span>📖</span><b>汉字王国</b><small>200个常用汉字</small></button>
+<button data-world="math"><span>🍎</span><b>数学花园</b><small>数字与10以内加减</small></button>
+<button data-world="english"><span>🦋</span><b>英语森林</b><small>美式英语听说</small></button>
+<button data-world="puzzle"><span>🗝️</span><b>神秘宝藏殿</b><small>观察与逻辑谜题</small></button>
+</section>
+<section class="panel" id="lesson"><div class="panelhead"><h2 id="title">🌸 今日学习任务</h2><small id="stage">准备出发</small></div><p id="intro">选择一个探险世界，和公主一起开始学习吧！</p><div id="content" class="content"><div class="fairy">🧚🏻‍♀️</div><h3>你好呀，小公主！</h3><p>今天我们一起学习新知识，寻找魔法宝石。</p></div><div id="feedback" class="feedback" hidden></div><div class="actions"><button class="secondary" id="listen">🔊 听一听</button><button class="primary" id="next">开始探险 ✨</button></div></section>
+<section class="panel"><h2>🎁 公主的成长记录</h2><div class="stats"><div>⭐<b id="statStars">0</b><small>获得星星</small></div><div>📚<b id="statWords">0</b><small>认识汉字</small></div><div>🏅<b id="statGames">0</b><small>完成挑战</small></div></div><p class="note">建议每次学习10–15分钟，以鼓励和探索为主。</p></section>
+<footer>第一版网页 App · 适配 iPad · 无广告 · 学习记录保存在本设备</footer>
+</div><script src="app.js"></script>
+</body></html>
