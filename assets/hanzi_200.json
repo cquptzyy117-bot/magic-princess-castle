@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "character": "天",
+    "pinyin": "tiān",
+    "example": "天空",
+    "unit": 1
+  },
+  {
+    "id": 2,
+    "character": "地",
+    "pinyin": "dì",
+    "example": "大地",
+    "unit": 1
+  },
+  {
+    "id": 3,
+    "character": "日",
+    "pinyin": "rì",
+    "example": "太阳",
+    "unit": 1
+  },
+  {
+    "id": 4,
+    "character": "月",
+    "pinyin": "yuè",
+    "example": "月亮",
+    "unit": 1
+  },
+  {
+    "id": 5,
+    "character": "山",
+    "pinyin": "shān",
+    "example": "大山",
+    "unit": 1
+  },
+  {
+    "id": 6,
+    "character": "水",
+    "pinyin": "shuǐ",
+    "example": "河水",
+    "unit": 1
+  },
+  {
+    "id": 7,
+    "character": "火",
+    "pinyin": "huǒ",
+    "example": "火苗",
+    "unit": 1
+  },
+  {
+    "id": 8,
+    "character": "云",
+    "pinyin": "yún",
+    "example": "白云",
+    "unit": 1
+  },
+  {
+    "id": 9,
+    "character": "雨",
+    "pinyin": "yǔ",
+    "example": "下雨",
+    "unit": 1
+  },
+  {
+    "id": 10,
+    "character": "风",
+    "pinyin": "fēng",
+    "example": "大风",
+    "unit": 1
+  },
+  {
+    "id": 11,
+    "character": "人",
+    "pinyin": "rén",
+    "example": "大人",
+    "unit": 2
+  },
+  {
+    "id": 12,
+    "character": "口",
+    "pinyin": "kǒu",
+    "example": "人口",
+    "unit": 2
+  },
+  {
+    "id": 13,
+    "character": "手",
+    "pinyin": "shǒu",
+    "example": "小手",
+    "unit": 2
+  },
+  {
+    "id": 14,
+    "character": "足",
+    "pinyin": "zú",
+    "example": "手足",
+    "unit": 2
+  },
+  {
+    "id": 15,
+    "character": "目",
+    "pinyin": "mù",
+    "example": "目光",
+    "unit": 2
+  },
+  {
+    "id": 16,
+    "character": "耳",
+    "pinyin": "ěr",
+    "example": "耳朵",
+    "unit": 2
+  },
+  {
+    "id": 17,
+    "character": "头",
+    "pinyin": "tóu",
+    "example": "头发",
+    "unit": 2
+  },
+  {
+    "id": 18,
+    "character": "心",
+    "pinyin": "xīn",
+    "example": "开心",
+    "unit": 2
+  },
+  {
+    "id": 19,
+    "character": "牙",
+    "pinyin": "yá",
+    "example": "牙齿",
+    "unit": 2
+  },
+  {
+    "id": 20,
+    "character": "脸",
+    "pinyin": "liǎn",
+    "example": "笑脸",
+    "unit": 2
+  },
+  {
+    "id": 21,
+    "character": "爸",
+    "pinyin": "bà",
+    "example": "爸爸",
+    "unit": 3
+  },
+  {
+    "id": 22,
+    "character": "妈",
+    "pinyin": "mā",
+    "example": "妈妈",
+    "unit": 3
+  },
+  {
+    "id": 23,
+    "character": "爷",
+    "pinyin": "yé",
+    "example": "爷爷",
+    "unit": 3
+  },
+  {
+    "id": 24,
+    "character": "奶",
+    "pinyin": "nǎi",
+    "example": "奶奶",
+    "unit": 3
+  },
+  {
+    "id": 25,
+    "character": "哥",
+    "pinyin": "gē",
+    "example": "哥哥",
+    "unit": 3
+  },
+  {
+    "id": 26,
+    "character": "姐",
+    "pinyin": "jiě",
+    "example": "姐姐",
+    "unit": 3
+  },
+  {
+    "id": 27,
+    "character": "弟",
+    "pinyin": "dì",
+    "example": "弟弟",
+    "unit": 3
+  },
+  {
+    "id": 28,
+    "character": "妹",
+    "pinyin": "mèi",
+    "example": "妹妹",
+    "unit": 3
+  },
+  {
+    "id": 29,
+    "character": "家",
+    "pinyin": "jiā",
+    "example": "回家",
+    "unit": 3
+  },
+  {
+    "id": 30,
+    "character": "门",
+    "pinyin": "mén",
+    "example": "大门",
+    "unit": 3
+  },
+  {
+    "id": 31,
+    "character": "猫",
+    "pinyin": "māo",
+    "example": "小猫",
+    "unit": 4
+  },
+  {
+    "id": 32,
+    "character": "狗",
+    "pinyin": "gǒu",
+    "example": "小狗",
+    "unit": 4
+  },
+  {
+    "id": 33,
+    "character": "鸟",
+    "pinyin": "niǎo",
+    "example": "小鸟",
+    "unit": 4
+  },
+  {
+    "id": 34,
+    "character": "鱼",
+    "pinyin": "yú",
+    "example": "小鱼",
+    "unit": 4
+  },
+  {
+    "id": 35,
+    "character": "马",
+    "pinyin": "mǎ",
+    "example": "小马",
+    "unit": 4
+  },
+  {
+    "id": 36,
+    "character": "牛",
+    "pinyin": "niú",
+    "example": "奶牛",
+    "unit": 4
+  },
+  {
+    "id": 37,
+    "character": "羊",
+    "pinyin": "yáng",
+    "example": "山羊",
+    "unit": 4
+  },
+  {
+    "id": 38,
+    "character": "兔",
+    "pinyin": "tù",
+    "example": "兔子",
+    "unit": 4
+  },
+  {
+    "id": 39,
+    "character": "鸡",
+    "pinyin": "jī",
+    "example": "小鸡",
+    "unit": 4
+  },
+  {
+    "id": 40,
+    "character": "虫",
+    "pinyin": "chóng",
+    "example": "小虫",
+    "unit": 4
+  },
+  {
+    "id": 41,
+    "character": "花",
+    "pinyin": "huā",
+    "example": "鲜花",
+    "unit": 5
+  },
+  {
+    "id": 42,
+    "character": "草",
+    "pinyin": "cǎo",
+    "example": "小草",
+    "unit": 5
+  },
+  {
+    "id": 43,
+    "character": "树",
+    "pinyin": "shù",
+    "example": "大树",
+    "unit": 5
+  },
+  {
+    "id": 44,
+    "character": "叶",
+    "pinyin": "yè",
+    "example": "树叶",
+    "unit": 5
+  },
+  {
+    "id": 45,
+    "character": "果",
+    "pinyin": "guǒ",
+    "example": "水果",
+    "unit": 5
+  },
+  {
+    "id": 46,
+    "character": "米",
+    "pinyin": "mǐ",
+    "example": "大米",
+    "unit": 5
+  },
+  {
+    "id": 47,
+    "character": "瓜",
+    "pinyin": "guā",
+    "example": "西瓜",
+    "unit": 5
+  },
+  {
+    "id": 48,
+    "character": "豆",
+    "pinyin": "dòu",
+    "example": "豆子",
+    "unit": 5
+  },
+  {
+    "id": 49,
+    "character": "竹",
+    "pinyin": "zhú",
+    "example": "竹子",
+    "unit": 5
+  },
+  {
+    "id": 50,
+    "character": "菜",
+    "pinyin": "cài",
+    "example": "青菜",
+    "unit": 5
+  },
+  {
+    "id": 51,
+    "character": "红",
+    "pinyin": "hóng",
+    "example": "红色",
+    "unit": 6
+  },
+  {
+    "id": 52,
+    "character": "黄",
+    "pinyin": "huáng",
+    "example": "黄色",
+    "unit": 6
+  },
+  {
+    "id": 53,
+    "character": "蓝",
+    "pinyin": "lán",
+    "example": "蓝色",
+    "unit": 6
+  },
+  {
+    "id": 54,
+    "character": "绿",
+    "pinyin": "lǜ",
+    "example": "绿色",
+    "unit": 6
+  },
+  {
+    "id": 55,
+    "character": "白",
+    "pinyin": "bái",
+    "example": "白云",
+    "unit": 6
+  },
+  {
+    "id": 56,
+    "character": "黑",
+    "pinyin": "hēi",
+    "example": "黑色",
+    "unit": 6
+  },
+  {
+    "id": 57,
+    "character": "大",
+    "pinyin": "dà",
+    "example": "大小",
+    "unit": 6
+  },
+  {
+    "id": 58,
+    "character": "小",
+    "pinyin": "xiǎo",
+    "example": "小手",
+    "unit": 6
+  },
+  {
+    "id": 59,
+    "character": "多",
+    "pinyin": "duō",
+    "example": "很多",
+    "unit": 6
+  },
+  {
+    "id": 60,
+    "character": "少",
+    "pinyin": "shǎo",
+    "example": "很少",
+    "unit": 6
+  },
+  {
+    "id": 61,
+    "character": "上",
+    "pinyin": "shàng",
+    "example": "上面",
+    "unit": 7
+  },
+  {
+    "id": 62,
+    "character": "下",
+    "pinyin": "xià",
+    "example": "下面",
+    "unit": 7
+  },
+  {
+    "id": 63,
+    "character": "左",
+    "pinyin": "zuǒ",
+    "example": "左边",
+    "unit": 7
+  },
+  {
+    "id": 64,
+    "character": "右",
+    "pinyin": "yòu",
+    "example": "右边",
+    "unit": 7
+  },
+  {
+    "id": 65,
+    "character": "中",
+    "pinyin": "zhōng",
+    "example": "中间",
+    "unit": 7
+  },
+  {
+    "id": 66,
+    "character": "前",
+    "pinyin": "qián",
+    "example": "前面",
+    "unit": 7
+  },
+  {
+    "id": 67,
+    "character": "后",
+    "pinyin": "hòu",
+    "example": "后面",
+    "unit": 7
+  },
+  {
+    "id": 68,
+    "character": "里",
+    "pinyin": "lǐ",
+    "example": "里面",
+    "unit": 7
+  },
+  {
+    "id": 69,
+    "character": "外",
+    "pinyin": "wài",
+    "example": "外面",
+    "unit": 7
+  },
+  {
+    "id": 70,
+    "character": "高",
+    "pinyin": "gāo",
+    "example": "高山",
+    "unit": 7
+  },
+  {
+    "id": 71,
+    "character": "长",
+    "pinyin": "cháng",
+    "example": "长短",
+    "unit": 8
+  },
+  {
+    "id": 72,
+    "character": "短",
+    "pinyin": "duǎn",
+    "example": "短发",
+    "unit": 8
+  },
+  {
+    "id": 73,
+    "character": "远",
+    "pinyin": "yuǎn",
+    "example": "远方",
+    "unit": 8
+  },
+  {
+    "id": 74,
+    "character": "近",
+    "pinyin": "jìn",
+    "example": "附近",
+    "unit": 8
+  },
+  {
+    "id": 75,
+    "character": "圆",
+    "pinyin": "yuán",
+    "example": "圆形",
+    "unit": 8
+  },
+  {
+    "id": 76,
+    "character": "方",
+    "pinyin": "fāng",
+    "example": "方形",
+    "unit": 8
+  },
+  {
+    "id": 77,
+    "character": "一",
+    "pinyin": "yī",
+    "example": "一个",
+    "unit": 8
+  },
+  {
+    "id": 78,
+    "character": "二",
+    "pinyin": "èr",
+    "example": "两个",
+    "unit": 8
+  },
+  {
+    "id": 79,
+    "character": "三",
+    "pinyin": "sān",
+    "example": "三个",
+    "unit": 8
+  },
+  {
+    "id": 80,
+    "character": "四",
+    "pinyin": "sì",
+    "example": "四个",
+    "unit": 8
+  },
+  {
+    "id": 81,
+    "character": "五",
+    "pinyin": "wǔ",
+    "example": "五朵",
+    "unit": 9
+  },
+  {
+    "id": 82,
+    "character": "六",
+    "pinyin": "liù",
+    "example": "六只",
+    "unit": 9
+  },
+  {
+    "id": 83,
+    "character": "七",
+    "pinyin": "qī",
+    "example": "七颗",
+    "unit": 9
+  },
+  {
+    "id": 84,
+    "character": "八",
+    "pinyin": "bā",
+    "example": "八个",
+    "unit": 9
+  },
+  {
+    "id": 85,
+    "character": "九",
+    "pinyin": "jiǔ",
+    "example": "九朵",
+    "unit": 9
+  },
+  {
+    "id": 86,
+    "character": "十",
+    "pinyin": "shí",
+    "example": "十个",
+    "unit": 9
+  },
+  {
+    "id": 87,
+    "character": "百",
+    "pinyin": "bǎi",
+    "example": "百花",
+    "unit": 9
+  },
+  {
+    "id": 88,
+    "character": "零",
+    "pinyin": "líng",
+    "example": "零个",
+    "unit": 9
+  },
+  {
+    "id": 89,
+    "character": "今",
+    "pinyin": "jīn",
+    "example": "今天",
+    "unit": 9
+  },
+  {
+    "id": 90,
+    "character": "明",
+    "pinyin": "míng",
+    "example": "明天",
+    "unit": 9
+  },
+  {
+    "id": 91,
+    "character": "昨",
+    "pinyin": "zuó",
+    "example": "昨天",
+    "unit": 10
+  },
+  {
+    "id": 92,
+    "character": "早",
+    "pinyin": "zǎo",
+    "example": "早上",
+    "unit": 10
+  },
+  {
+    "id": 93,
+    "character": "晚",
+    "pinyin": "wǎn",
+    "example": "晚上",
+    "unit": 10
+  },
+  {
+    "id": 94,
+    "character": "年",
+    "pinyin": "nián",
+    "example": "新年",
+    "unit": 10
+  },
+  {
+    "id": 95,
+    "character": "星",
+    "pinyin": "xīng",
+    "example": "星星",
+    "unit": 10
+  },
+  {
+    "id": 96,
+    "character": "光",
+    "pinyin": "guāng",
+    "example": "阳光",
+    "unit": 10
+  },
+  {
+    "id": 97,
+    "character": "春",
+    "pinyin": "chūn",
+    "example": "春天",
+    "unit": 10
+  },
+  {
+    "id": 98,
+    "character": "夏",
+    "pinyin": "xià",
+    "example": "夏天",
+    "unit": 10
+  },
+  {
+    "id": 99,
+    "character": "秋",
+    "pinyin": "qiū",
+    "example": "秋天",
+    "unit": 10
+  },
+  {
+    "id": 100,
+    "character": "冬",
+    "pinyin": "dōng",
+    "example": "冬天",
+    "unit": 10
+  },
+  {
+    "id": 101,
+    "character": "来",
+    "pinyin": "lái",
+    "example": "回来",
+    "unit": 11
+  },
+  {
+    "id": 102,
+    "character": "去",
+    "pinyin": "qù",
+    "example": "出去",
+    "unit": 11
+  },
+  {
+    "id": 103,
+    "character": "走",
+    "pinyin": "zǒu",
+    "example": "走路",
+    "unit": 11
+  },
+  {
+    "id": 104,
+    "character": "跑",
+    "pinyin": "pǎo",
+    "example": "跑步",
+    "unit": 11
+  },
+  {
+    "id": 105,
+    "character": "跳",
+    "pinyin": "tiào",
+    "example": "跳高",
+    "unit": 11
+  },
+  {
+    "id": 106,
+    "character": "坐",
+    "pinyin": "zuò",
+    "example": "坐下",
+    "unit": 11
+  },
+  {
+    "id": 107,
+    "character": "站",
+    "pinyin": "zhàn",
+    "example": "站好",
+    "unit": 11
+  },
+  {
+    "id": 108,
+    "character": "看",
+    "pinyin": "kàn",
+    "example": "看书",
+    "unit": 11
+  },
+  {
+    "id": 109,
+    "character": "听",
+    "pinyin": "tīng",
+    "example": "听见",
+    "unit": 11
+  },
+  {
+    "id": 110,
+    "character": "说",
+    "pinyin": "shuō",
+    "example": "说话",
+    "unit": 11
+  },
+  {
+    "id": 111,
+    "character": "读",
+    "pinyin": "dú",
+    "example": "读书",
+    "unit": 12
+  },
+  {
+    "id": 112,
+    "character": "写",
+    "pinyin": "xiě",
+    "example": "写字",
+    "unit": 12
+  },
+  {
+    "id": 113,
+    "character": "画",
+    "pinyin": "huà",
+    "example": "画画",
+    "unit": 12
+  },
+  {
+    "id": 114,
+    "character": "吃",
+    "pinyin": "chī",
+    "example": "吃饭",
+    "unit": 12
+  },
+  {
+    "id": 115,
+    "character": "喝",
+    "pinyin": "hē",
+    "example": "喝水",
+    "unit": 12
+  },
+  {
+    "id": 116,
+    "character": "睡",
+    "pinyin": "shuì",
+    "example": "睡觉",
+    "unit": 12
+  },
+  {
+    "id": 117,
+    "character": "笑",
+    "pinyin": "xiào",
+    "example": "笑脸",
+    "unit": 12
+  },
+  {
+    "id": 118,
+    "character": "哭",
+    "pinyin": "kū",
+    "example": "哭声",
+    "unit": 12
+  },
+  {
+    "id": 119,
+    "character": "爱",
+    "pinyin": "ài",
+    "example": "爱心",
+    "unit": 12
+  },
+  {
+    "id": 120,
+    "character": "好",
+    "pinyin": "hǎo",
+    "example": "你好",
+    "unit": 12
+  },
+  {
+    "id": 121,
+    "character": "我",
+    "pinyin": "wǒ",
+    "example": "我们",
+    "unit": 13
+  },
+  {
+    "id": 122,
+    "character": "你",
+    "pinyin": "nǐ",
+    "example": "你们",
+    "unit": 13
+  },
+  {
+    "id": 123,
+    "character": "他",
+    "pinyin": "tā",
+    "example": "他们",
+    "unit": 13
+  },
+  {
+    "id": 124,
+    "character": "她",
+    "pinyin": "tā",
+    "example": "她们",
+    "unit": 13
+  },
+  {
+    "id": 125,
+    "character": "是",
+    "pinyin": "shì",
+    "example": "不是",
+    "unit": 13
+  },
+  {
+    "id": 126,
+    "character": "有",
+    "pinyin": "yǒu",
+    "example": "有趣",
+    "unit": 13
+  },
+  {
+    "id": 127,
+    "character": "在",
+    "pinyin": "zài",
+    "example": "在家",
+    "unit": 13
+  },
+  {
+    "id": 128,
+    "character": "不",
+    "pinyin": "bù",
+    "example": "不要",
+    "unit": 13
+  },
+  {
+    "id": 129,
+    "character": "要",
+    "pinyin": "yào",
+    "example": "需要",
+    "unit": 13
+  },
+  {
+    "id": 130,
+    "character": "给",
+    "pinyin": "gěi",
+    "example": "送给",
+    "unit": 13
+  },
+  {
+    "id": 131,
+    "character": "开",
+    "pinyin": "kāi",
+    "example": "开门",
+    "unit": 14
+  },
+  {
+    "id": 132,
+    "character": "关",
+    "pinyin": "guān",
+    "example": "关门",
+    "unit": 14
+  },
+  {
+    "id": 133,
+    "character": "进",
+    "pinyin": "jìn",
+    "example": "进去",
+    "unit": 14
+  },
+  {
+    "id": 134,
+    "character": "出",
+    "pinyin": "chū",
+    "example": "出来",
+    "unit": 14
+  },
+  {
+    "id": 135,
+    "character": "回",
+    "pinyin": "huí",
+    "example": "回家",
+    "unit": 14
+  },
+  {
+    "id": 136,
+    "character": "见",
+    "pinyin": "jiàn",
+    "example": "再见",
+    "unit": 14
+  },
+  {
+    "id": 137,
+    "character": "找",
+    "pinyin": "zhǎo",
+    "example": "寻找",
+    "unit": 14
+  },
+  {
+    "id": 138,
+    "character": "拿",
+    "pinyin": "ná",
+    "example": "拿起",
+    "unit": 14
+  },
+  {
+    "id": 139,
+    "character": "放",
+    "pinyin": "fàng",
+    "example": "放下",
+    "unit": 14
+  },
+  {
+    "id": 140,
+    "character": "做",
+    "pinyin": "zuò",
+    "example": "做饭",
+    "unit": 14
+  },
+  {
+    "id": 141,
+    "character": "玩",
+    "pinyin": "wán",
+    "example": "玩耍",
+    "unit": 15
+  },
+  {
+    "id": 142,
+    "character": "学",
+    "pinyin": "xué",
+    "example": "学习",
+    "unit": 15
+  },
+  {
+    "id": 143,
+    "character": "问",
+    "pinyin": "wèn",
+    "example": "问题",
+    "unit": 15
+  },
+  {
+    "id": 144,
+    "character": "答",
+    "pinyin": "dá",
+    "example": "回答",
+    "unit": 15
+  },
+  {
+    "id": 145,
+    "character": "书",
+    "pinyin": "shū",
+    "example": "书本",
+    "unit": 15
+  },
+  {
+    "id": 146,
+    "character": "笔",
+    "pinyin": "bǐ",
+    "example": "铅笔",
+    "unit": 15
+  },
+  {
+    "id": 147,
+    "character": "纸",
+    "pinyin": "zhǐ",
+    "example": "白纸",
+    "unit": 15
+  },
+  {
+    "id": 148,
+    "character": "字",
+    "pinyin": "zì",
+    "example": "汉字",
+    "unit": 15
+  },
+  {
+    "id": 149,
+    "character": "车",
+    "pinyin": "chē",
+    "example": "汽车",
+    "unit": 15
+  },
+  {
+    "id": 150,
+    "character": "船",
+    "pinyin": "chuán",
+    "example": "小船",
+    "unit": 15
+  },
+  {
+    "id": 151,
+    "character": "飞",
+    "pinyin": "fēi",
+    "example": "飞鸟",
+    "unit": 16
+  },
+  {
+    "id": 152,
+    "character": "路",
+    "pinyin": "lù",
+    "example": "马路",
+    "unit": 16
+  },
+  {
+    "id": 153,
+    "character": "灯",
+    "pinyin": "dēng",
+    "example": "台灯",
+    "unit": 16
+  },
+  {
+    "id": 154,
+    "character": "伞",
+    "pinyin": "sǎn",
+    "example": "雨伞",
+    "unit": 16
+  },
+  {
+    "id": 155,
+    "character": "衣",
+    "pinyin": "yī",
+    "example": "衣服",
+    "unit": 16
+  },
+  {
+    "id": 156,
+    "character": "鞋",
+    "pinyin": "xié",
+    "example": "鞋子",
+    "unit": 16
+  },
+  {
+    "id": 157,
+    "character": "帽",
+    "pinyin": "mào",
+    "example": "帽子",
+    "unit": 16
+  },
+  {
+    "id": 158,
+    "character": "饭",
+    "pinyin": "fàn",
+    "example": "米饭",
+    "unit": 16
+  },
+  {
+    "id": 159,
+    "character": "面",
+    "pinyin": "miàn",
+    "example": "面条",
+    "unit": 16
+  },
+  {
+    "id": 160,
+    "character": "蛋",
+    "pinyin": "dàn",
+    "example": "鸡蛋",
+    "unit": 16
+  },
+  {
+    "id": 161,
+    "character": "糖",
+    "pinyin": "táng",
+    "example": "糖果",
+    "unit": 17
+  },
+  {
+    "id": 162,
+    "character": "肉",
+    "pinyin": "ròu",
+    "example": "牛肉",
+    "unit": 17
+  },
+  {
+    "id": 163,
+    "character": "茶",
+    "pinyin": "chá",
+    "example": "茶水",
+    "unit": 17
+  },
+  {
+    "id": 164,
+    "character": "饼",
+    "pinyin": "bǐng",
+    "example": "饼干",
+    "unit": 17
+  },
+  {
+    "id": 165,
+    "character": "房",
+    "pinyin": "fáng",
+    "example": "房子",
+    "unit": 17
+  },
+  {
+    "id": 166,
+    "character": "床",
+    "pinyin": "chuáng",
+    "example": "小床",
+    "unit": 17
+  },
+  {
+    "id": 167,
+    "character": "桌",
+    "pinyin": "zhuō",
+    "example": "桌子",
+    "unit": 17
+  },
+  {
+    "id": 168,
+    "character": "椅",
+    "pinyin": "yǐ",
+    "example": "椅子",
+    "unit": 17
+  },
+  {
+    "id": 169,
+    "character": "园",
+    "pinyin": "yuán",
+    "example": "花园",
+    "unit": 17
+  },
+  {
+    "id": 170,
+    "character": "校",
+    "pinyin": "xiào",
+    "example": "学校",
+    "unit": 17
+  },
+  {
+    "id": 171,
+    "character": "班",
+    "pinyin": "bān",
+    "example": "班级",
+    "unit": 18
+  },
+  {
+    "id": 172,
+    "character": "师",
+    "pinyin": "shī",
+    "example": "老师",
+    "unit": 18
+  },
+  {
+    "id": 173,
+    "character": "友",
+    "pinyin": "yǒu",
+    "example": "朋友",
+    "unit": 18
+  },
+  {
+    "id": 174,
+    "character": "朋",
+    "pinyin": "péng",
+    "example": "朋友",
+    "unit": 18
+  },
+  {
+    "id": 175,
+    "character": "宝",
+    "pinyin": "bǎo",
+    "example": "宝贝",
+    "unit": 18
+  },
+  {
+    "id": 176,
+    "character": "贝",
+    "pinyin": "bèi",
+    "example": "宝贝",
+    "unit": 18
+  },
+  {
+    "id": 177,
+    "character": "王",
+    "pinyin": "wáng",
+    "example": "国王",
+    "unit": 18
+  },
+  {
+    "id": 178,
+    "character": "公",
+    "pinyin": "gōng",
+    "example": "公主",
+    "unit": 18
+  },
+  {
+    "id": 179,
+    "character": "主",
+    "pinyin": "zhǔ",
+    "example": "主人",
+    "unit": 18
+  },
+  {
+    "id": 180,
+    "character": "城",
+    "pinyin": "chéng",
+    "example": "城堡",
+    "unit": 18
+  },
+  {
+    "id": 181,
+    "character": "堡",
+    "pinyin": "bǎo",
+    "example": "城堡",
+    "unit": 19
+  },
+  {
+    "id": 182,
+    "character": "国",
+    "pinyin": "guó",
+    "example": "国家",
+    "unit": 19
+  },
+  {
+    "id": 183,
+    "character": "旗",
+    "pinyin": "qí",
+    "example": "红旗",
+    "unit": 19
+  },
+  {
+    "id": 184,
+    "character": "乐",
+    "pinyin": "lè",
+    "example": "快乐",
+    "unit": 19
+  },
+  {
+    "id": 185,
+    "character": "美",
+    "pinyin": "měi",
+    "example": "美丽",
+    "unit": 19
+  },
+  {
+    "id": 186,
+    "character": "新",
+    "pinyin": "xīn",
+    "example": "新年",
+    "unit": 19
+  },
+  {
+    "id": 187,
+    "character": "清",
+    "pinyin": "qīng",
+    "example": "清水",
+    "unit": 19
+  },
+  {
+    "id": 188,
+    "character": "香",
+    "pinyin": "xiāng",
+    "example": "花香",
+    "unit": 19
+  },
+  {
+    "id": 189,
+    "character": "甜",
+    "pinyin": "tián",
+    "example": "甜甜",
+    "unit": 19
+  },
+  {
+    "id": 190,
+    "character": "亮",
+    "pinyin": "liàng",
+    "example": "明亮",
+    "unit": 19
+  },
+  {
+    "id": 191,
+    "character": "快",
+    "pinyin": "kuài",
+    "example": "快乐",
+    "unit": 20
+  },
+  {
+    "id": 192,
+    "character": "慢",
+    "pinyin": "màn",
+    "example": "慢慢",
+    "unit": 20
+  },
+  {
+    "id": 193,
+    "character": "轻",
+    "pinyin": "qīng",
+    "example": "轻轻",
+    "unit": 20
+  },
+  {
+    "id": 194,
+    "character": "石",
+    "pinyin": "shí",
+    "example": "石头",
+    "unit": 20
+  },
+  {
+    "id": 195,
+    "character": "田",
+    "pinyin": "tián",
+    "example": "田地",
+    "unit": 20
+  },
+  {
+    "id": 196,
+    "character": "土",
+    "pinyin": "tǔ",
+    "example": "泥土",
+    "unit": 20
+  },
+  {
+    "id": 197,
+    "character": "雪",
+    "pinyin": "xuě",
+    "example": "雪花",
+    "unit": 20
+  },
+  {
+    "id": 198,
+    "character": "冰",
+    "pinyin": "bīng",
+    "example": "冰块",
+    "unit": 20
+  },
+  {
+    "id": 199,
+    "character": "海",
+    "pinyin": "hǎi",
+    "example": "大海",
+    "unit": 20
+  },
+  {
+    "id": 200,
+    "character": "河",
+    "pinyin": "hé",
+    "example": "小河",
+    "unit": 20
+  }
+]
