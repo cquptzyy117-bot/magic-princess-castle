@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#17244f">
+<title>胡渝宁公主：冰雪魔法王国</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;600;800;900&display=swap');
+:root{--navy:#17244f;--deep:#26386d;--ice:#bcecff;--violet:#b7a5ff;--pink:#ffbfdc;--gold:#ffe28a;--mint:#bdf4df;--white:#fff}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:"Noto Sans SC","PingFang SC",sans-serif;color:#26345e}
+body{background:radial-gradient(ellipse at 50% 0%,#fff 0,#e4f6ff 34%,#d9d4ff 70%,#f9ddeb 100%);overflow-x:hidden}
+button{font:inherit;border:0;cursor:pointer;color:inherit}button:focus-visible{outline:4px solid #ffcc69;outline-offset:3px}
+#app{max-width:1120px;margin:auto;padding:12px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#17244feF;color:white;padding:10px 14px;border:2px solid #ffffff8a;border-radius:18px;box-shadow:0 7px 20px #1a2b6140;position:relative;z-index:3}
+.brand{font-weight:900;letter-spacing:.5px}.brand small{display:block;color:#c9eaff;font-size:11px;font-weight:600;letter-spacing:2px}
+.resources{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.resource{background:#ffffff1b;border:1px solid #ffffff50;border-radius:99px;padding:7px 10px;font-size:13px;font-weight:800;white-space:nowrap}
+.hero{position:relative;overflow:hidden;border-radius:26px;margin-top:12px;min-height:230px;padding:22px;background:linear-gradient(125deg,#34518a,#668cc2 43%,#b7a5e9 75%,#f4bfdc);color:white;border:2px solid white;box-shadow:0 10px 24px #4c548a35}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 24%,#fff8 0 2px,transparent 3px),radial-gradient(circle at 88% 60%,#fff9 0 3px,transparent 4px),radial-gradient(circle at 56% 20%,#fff8 0 2px,transparent 3px);background-size:80px 80px,110px 110px,65px 65px;animation:sparkle 7s linear infinite}
+.heroInner{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:800px;margin:auto}.hero h1{font-size:clamp(25px,5vw,42px);line-height:1.18;margin:0 0 8px;text-shadow:0 3px 8px #14265055}.hero p{margin:0;line-height:1.7;color:#f5f8ff;max-width:540px}.heroArt{font-size:clamp(72px,15vw,135px);filter:drop-shadow(0 12px 8px #14265055);animation:float 3.6s ease-in-out infinite;white-space:nowrap}
+.chapterTag{display:inline-block;background:#ffffff24;border:1px solid #ffffff7a;border-radius:99px;padding:5px 11px;font-size:12px;margin-bottom:8px}
+.layout{display:grid;grid-template-columns:1fr 300px;gap:12px;margin-top:12px}.main,.side{background:#ffffffd9;border:2px solid white;border-radius:23px;box-shadow:0 8px 22px #4c548a1c;padding:16px;min-width:0}.side{align-self:start}
+.sectionTitle{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.sectionTitle h2{font-size:21px;margin:0;color:#273a70}.muted{color:#7380a2;font-size:13px;line-height:1.6}
+.map{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}
+.world{position:relative;overflow:hidden;min-height:140px;border-radius:19px;padding:13px;color:white;text-align:left;border:2px solid #fff;box-shadow:0 5px 0 #8b91bb55;transition:.2s;display:flex;flex-direction:column;justify-content:space-between}
+.world:active{transform:translateY(3px);box-shadow:0 2px 0 #8b91bb55}.world .emoji{font-size:45px;filter:drop-shadow(0 4px 3px #1d2d5340)}.world b{font-size:17px;text-shadow:0 2px 5px #18254d66}.world small{font-size:11px;color:#ffffffdf}
+.w1{background:linear-gradient(145deg,#3979a8,#8acbe9)}.w2{background:linear-gradient(145deg,#3c8c75,#9dd7a4)}.w3{background:linear-gradient(145deg,#ba7d46,#f4c978)}.w4{background:linear-gradient(145deg,#8064bc,#c5a8ee)}.w5{background:linear-gradient(145deg,#5d4d83,#bc84bd)}.w6{background:linear-gradient(145deg,#34436d,#8a9acb)}
+.world.locked{filter:grayscale(.65);opacity:.72}.world.locked:after{content:"🔒";position:absolute;right:12px;top:10px;font-size:22px}
+.btn{border-radius:14px;padding:11px 15px;font-weight:800;background:linear-gradient(135deg,#d9f4ff,#e8ddff);border:2px solid white;box-shadow:0 4px 0 #b9b3dd;color:#354574}.btn.primary{background:linear-gradient(135deg,#ffcae0,#d7c9ff);box-shadow:0 4px 0 #c3a5d8}.btn.gold{background:linear-gradient(135deg,#fff0ae,#ffc96d);box-shadow:0 4px 0 #d5aa58}.btn.dark{background:#273b70;color:white;box-shadow:0 4px 0 #18264d}.btn:active{transform:translateY(3px);box-shadow:none}.btnrow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+.quest{background:linear-gradient(135deg,#f2f0ff,#e6f8ff);border:1px solid #dedbff;border-radius:17px;padding:12px;margin:10px 0}
+.quest strong{color:#4a4b91}.progress{height:11px;background:#e6e9f8;border-radius:99px;overflow:hidden;margin-top:7px}.progress span{height:100%;display:block;background:linear-gradient(90deg,#7ed7ec,#a996f4,#ffb6d4);border-radius:99px;transition:width .4s}
+.side h3{margin:0 0 9px;font-size:17px}.avatarRow{display:flex;align-items:center;gap:10px;background:#f4f2ff;border-radius:15px;padding:10px;margin-bottom:9px}.avatar{font-size:39px}.avatarRow b{display:block}.avatarRow small{font-size:11px;color:#7981a2}
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.badge{background:#f6f3ff;border-radius:12px;text-align:center;padding:8px 2px;font-size:24px}.badge small{display:block;font-size:10px;color:#7a7f9c}
+.screen{min-height:400px}.back{background:transparent;color:#65729a;font-weight:800;padding:4px 0 12px}.missionHead{background:linear-gradient(120deg,#e1f5ff,#f6eaff);border-radius:18px;padding:13px;text-align:center}.missionHead .scene{font-size:60px;line-height:1.35}.missionHead h2{margin:2px 0 4px;font-size:22px}.missionHead p{margin:0;color:#7580a1;font-size:13px}
+.question{font-size:20px;text-align:center;font-weight:800;background:#fff8e8;border:2px solid #ffebbd;border-radius:17px;padding:16px;margin:12px 0}.question .big{font-size:54px;display:block;margin:7px}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.answer{min-height:72px;border-radius:16px;background:white;border:2px solid #dedbff;box-shadow:0 3px 0 #d6cfee;font-size:23px;font-weight:800;padding:9px}.answer:active{transform:translateY(2px);box-shadow:none}.answer.good{background:#dcf9e8;border-color:#80d8a4}.answer.bad{background:#ffe5e9;border-color:#ff9faf}.feedback{text-align:center;min-height:34px;margin:10px 0;color:#6654ad;font-weight:800}
+.wordCard{font-size:90px;text-align:center;color:#3c518b;background:linear-gradient(140deg,#eafaff,#f5eaff);border-radius:20px;padding:16px;margin:12px 0;animation:pop .35s}.hint{text-align:center;color:#7380a2;font-size:13px}
+.storybox{font-size:16px;line-height:1.9;background:#fff8fb;border:1px solid #f4d8e9;border-radius:18px;padding:15px;margin:12px 0}
+footer{text-align:center;font-size:11px;color:#8a91ac;padding:17px}
+.modal{position:fixed;inset:0;background:#15234dcc;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modalBox{width:min(450px,100%);background:#fff;border:3px solid #fff;border-radius:24px;padding:22px;text-align:center;box-shadow:0 20px 60px #1118;animation:pop .3s}.modalBox .treasure{font-size:72px}.modalBox h2{margin:5px;color:#4d4c91}
+.confetti{position:fixed;pointer-events:none;z-index:11;font-size:25px;animation:fall 1.5s ease-out forwards}
+@keyframes float{50%{transform:translateY(-12px) rotate(2deg)}}@keyframes sparkle{to{background-position:200px 200px,150px 120px,100px 180px}}@keyframes pop{from{transform:scale(.8);opacity:.4}to{transform:scale(1);opacity:1}}@keyframes fall{to{transform:translateY(75vh) rotate(420deg);opacity:0}}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.side{order:-1}.side .badges{grid-template-columns:repeat(6,1fr)}.side .avatarRow{display:none}.hero{min-height:190px;padding:16px}.map{grid-template-columns:repeat(2,1fr)}.main{padding:12px}.screen{min-height:350px}}
+@media(max-width:390px){.resources .resource{font-size:11px;padding:6px 8px}.map{gap:7px}.world{min-height:125px;padding:10px}.world .emoji{font-size:37px}}
+</style></head>
+<body><div id="app">
+<div class="top"><div class="brand">❄️ 冰雪魔法王国<small>HU YUNING'S FAIRYTALE QUEST</small></div><div class="resources"><div class="resource">⭐ <span id="stars">0</span></div><div class="resource">💎 <span id="crystals">0</span>/4</div><div class="resource">🏅 <span id="medals">0</span></div></div></div>
+<section class="hero"><div class="heroInner"><div><span class="chapterTag">专属童话冒险 · 第二版</span><h1>胡渝宁公主<br>冰雪魔法王国</h1><p>勇敢、善良又聪明的公主，快来收集四颗魔法水晶，唤醒沉睡的王国吧！</p></div><div class="heroArt">👸🏻</div></div></section>
+<div class="layout"><main class="main" id="main"></main><aside class="side">
+<div class="avatarRow"><div class="avatar">👸🏻</div><div><b>胡渝宁公主</b><small>王国首席小小冒险家</small></div></div>
+<h3>✨ 冒险成长手册</h3><div class="quest"><strong>魔法水晶收集</strong><div class="progress"><span id="crystalbar" style="width:0%"></span></div><small class="muted" id="crystaltext">完成四个王国的挑战，找回水晶。</small></div>
+<h3 style="margin-top:14px">🏆 我的勋章</h3><div class="badges" id="badgeList"></div>
+<div class="btnrow"><button class="btn" onclick="speak('你好，胡渝宁公主！欢迎来到冰雪魔法王国！')">🔊 听欢迎词</button><button class="btn" onclick="resetGame()">↻ 重新开始</button></div>
+<p class="muted" style="margin-top:12px">游戏进度保存在当前浏览器设备中。建议家长陪伴，每次玩 10–15 分钟。</p>
+</aside></div><footer>原创童话启蒙游戏 · 适合学龄前儿童 · 语音功能取决于浏览器设备设置</footer></div>
+<div class="modal" id="modal"><div class="modalBox"><div class="treasure" id="modalEmoji">💎</div><h2 id="modalTitle">魔法水晶到手！</h2><p id="modalText">公主真棒！</p><button class="btn primary" onclick="closeModal()">继续冒险 ✨</button></div></div>
+<script>
+const $=s=>document.querySelector(s);
+const vocab=[
+["一","数字1","1根手指"],["二","数字2","两只眼睛"],["三","数字3","三颗星星"],["四","数字4","四朵花"],["五","数字5","五根手指"],["六","数字6","六只小鱼"],["七","数字7","七色彩虹"],["八","数字8","八条小腿"],["九","数字9","九颗糖果"],["十","数字10","十全十美"],
+["人","人","一个人"],["口","嘴巴","张开口"],["手","手","拍拍手"],["目","眼睛","明亮的目"],["耳","耳朵","用耳听"],["头","头","点点头"],["大","大","大城堡"],["小","小","小精灵"],["上","上面","星星在上"],["下","下面","小鱼在下"],
+["日","太阳","红日升起"],["月","月亮","月亮弯弯"],["水","水","清清的水"],["火","火","温暖的火"],["山","大山","高高的山"],["石","石头","圆圆石头"],["田","田地","田里种菜"],["土","泥土","松松的土"],["木","树木","一棵树木"],["林","树林","两棵树"],
+["花","花朵","漂亮的花"],["草","小草","绿绿的小草"],["云","云朵","白云飘飘"],["雨","下雨","雨点落下"],["风","风","风儿吹"],["雪","雪花","雪花飞舞"],["星","星星","天上星星"],["光","光亮","闪闪发光"],["门","大门","打开大门"],["车","汽车","小汽车"],
+["马","小马","马儿跑"],["牛","奶牛","牛儿叫"],["羊","小羊","小羊咩咩"],["鸟","小鸟","鸟儿飞"],["鱼","小鱼","鱼儿游"],["虫","小虫","小虫爬"],["米","米饭","香香米饭"],["书","书本","打开书本"],["本","本子","一本本子"],["字","汉字","认识汉字"],
+["你","你","你真棒"],["我","我","我是公主"],["他","他","他是王子"],["好","你好","大家好"],["爱","爱心","爱护朋友"],["来","过来","欢迎你来"],["去","回去","一起回去"],["开","打开","打开宝箱"],["关","关门","轻轻关门"],["看","看见","看一看"],
+["听","听见","仔细听"],["说","说话","说你好"],["读","读书","大声读"],["写","写字","学写字"],["学","学习","快乐学"],["校","学校","上学校"],["家","回家","温暖的家"],["爸","爸爸","爸爸好"],["妈","妈妈","妈妈好"],["友","朋友","好朋友"],
+["早","早上","早上好"],["晚","晚上","晚上好"],["天","天空","蓝蓝的天"],["地","大地","美丽大地"],["白","白色","白雪"],["黑","黑色","黑夜"],["红","红色","红花"],["黄","黄色","黄花"],["蓝","蓝色","蓝天"],["绿","绿色","绿草"],
+["上","上","上楼梯"],["下","下","下楼梯"],["左","左边","左手"],["右","右边","右手"],["中","中间","站中间"],["前","前面","走在前"],["后","后面","跟在后"],["里","里面","盒子里"],["外","外面","门外"],["多","很多","好多星星"],
+["少","很少","少一点"],["长","长长","长头发"],["短","短短","短尾巴"],["高","高高","高城堡"],["低","低低","低下头"],["快","快快","快跑"],["慢","慢慢","慢慢走"],["冷","寒冷","冰雪冷"],["热","热热","太阳热"],["甜","甜甜","甜蛋糕"],
+["春","春天","春天花开"],["夏","夏天","夏天游泳"],["秋","秋天","秋天落叶"],["冬","冬天","冬天有雪"],["花","花朵","花园"],["果","水果","苹果"],["树","大树","树叶"],["叶","树叶","绿叶"],["河","小河","河水流"],["海","大海","大海蓝"],
+["桥","小桥","走过桥"],["路","道路","回家的路"],["船","小船","船儿开"],["飞","飞翔","小鸟飞"],["走","走路","向前走"],["跑","跑步","跑得快"],["跳","跳跃","跳一跳"],["坐","坐下","坐椅子"],["站","站立","站起来"],["玩","玩耍","开心玩"],
+["笑","笑脸","笑哈哈"],["哭","哭泣","不哭了"],["吃","吃饭","吃苹果"],["喝","喝水","喝口水"],["睡","睡觉","睡得香"],["衣","衣服","穿衣服"],["书","书本","看书"],["画","画画","画一朵花"],["球","皮球","踢皮球"],["家","家园","回家啦"],
+["公","公主","公主殿下"],["主","主人","小主人"],["王","国王","国王"],["子","孩子","好孩子"],["城","城堡","城堡高高"],["堡","城堡","魔法城堡"],["森","森林","森林探险"],["林","树林","树林深深"],["魔","魔法","魔法棒"],["法","办法","想个办法"],
+["猫","小猫","小猫喵喵"],["狗","小狗","小狗汪汪"],["兔","兔子","小兔跳跳"],["熊","小熊","小熊抱抱"],["龙","小龙","喷火小龙"],["象","大象","大象鼻子"],["鹿","小鹿","小鹿跑跑"],["虫","毛毛虫","毛毛虫"],["竹","竹子","竹叶"],["果","水果","水果甜甜"],
+["红","红色","红苹果"],["圆","圆形","圆圆月亮"],["方","方形","方方窗户"],["三","三","三个朋友"],["四","四","四颗水晶"],["五","五","五只蝴蝶"],["新","新的","新衣服"],["美","美丽","美丽公主"],["亮","明亮","星星亮"],["真","真的","真勇敢"]
+];
+const english=[["apple","🍎","苹果"],["cat","🐱","猫"],["dog","🐶","狗"],["sun","☀️","太阳"],["moon","🌙","月亮"],["star","⭐","星星"],["book","📖","书"],["flower","🌸","花"],["bird","🐦","小鸟"],["fish","🐟","鱼"],["water","💧","水"],["cake","🎂","蛋糕"],["queen","👑","女王"],["king","🤴","国王"],["ice","🧊","冰"],["snow","❄️","雪"],["tree","🌳","树"],["car","🚗","汽车"],["red","🔴","红色"],["blue","🔵","蓝色"]];
+let state={stars:0,crystals:[],medals:[],seen:[],nlevel:0,elevel:0,ll:0,story:0};
+try{state={...state,...JSON.parse(localStorage.getItem("hyn_princess_v2")||"{}")}}catch(e){}
+const save=()=>{try{localStorage.setItem("hyn_princess_v2",JSON.stringify(state))}catch(e){};updateHUD()};
+function updateHUD(){$("#stars").textContent=state.stars;$("#crystals").textContent=state.crystals.length;$("#medals").textContent=state.medals.length;$("#crystalbar").style.width=(state.crystals.length*25)+"%";$("#crystaltext").textContent=state.crystals.length===4?"四颗水晶已经集齐！最终城堡已开启！":`已找到 ${state.crystals.length} / 4 颗魔法水晶` ;$("#badgeList").innerHTML=[["🀄","识字小达人",state.medals.includes("字")],["🔢","数字魔法师",state.medals.includes("数")],["🔤","英语精灵",state.medals.includes("英")],["🧩","逻辑侦探",state.medals.includes("逻")],["💎","水晶守护者",state.crystals.length===4],["👑","王国英雄",state.crystals.length===4]].map(x=>`<div class="badge" style="opacity:${x[2]?1:.3}">${x[0]}<small>${x[1]}</small></div>`).join("")}
+function speak(t,lang="zh-CN"){if(!("speechSynthesis"in window)){say("当前浏览器暂不支持语音朗读");return}speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang=lang;u.rate=.78;u.pitch=1.12;speechSynthesis.speak(u)}
+function confetti(){["✨","⭐","💎","🌸","❄️"].forEach((e,i)=>{let x=document.createElement("div");x.className="confetti";x.textContent=e;x.style.left=(10+i*18)+"%";x.style.top="10%";document.body.append(x);setTimeout(()=>x.remove(),1600)})}
+function modal(title,text,emoji="💎"){ $("#modalTitle").textContent=title;$("#modalText").textContent=text;$("#modalEmoji").textContent=emoji;$("#modal").classList.add("show");confetti()}
+function closeModal(){$("#modal").classList.remove("show")}
+function say(t){$("#feedback").textContent=t}
+function home(){renderHome()}
+function renderHome(){
+$("#main").innerHTML=`<div class="sectionTitle"><h2>🗺️ 王国冒险地图</h2><span class="muted">选择一个地方开始冒险</span></div>
+<div class="storybox"><b>📜 王国来信</b><br>胡渝宁公主：邪恶的冰雾怪兽偷走了四颗魔法水晶，王子被困在水晶城堡深处。请你运用汉字、数字、英语和逻辑智慧，找回水晶，解除魔法！<div style="text-align:right">—— 魔法精灵露露 🧚</div></div>
+<div class="map">
+<button class="world w1" onclick="openMission('字')"><span class="emoji">📚</span><span><b>汉字花园</b><br><small>认识汉字 · 图片联想</small></span></button>
+<button class="world w2" onclick="openMission('数')"><span class="emoji">🔢</span><span><b>数字山谷</b><br><small>数数 · 比较 · 加减</small></span></button>
+<button class="world w3" onclick="openMission('英')"><span class="emoji">🦋</span><span><b>英语花园</b><br><small>单词 · 听音 · 配对</small></span></button>
+<button class="world w4" onclick="openMission('逻')"><span class="emoji">🧩</span><span><b>智慧城堡</b><br><small>规律 · 分类 · 推理</small></span></button>
+<button class="world w5 ${state.crystals.length<4?'locked':''}" onclick="openMission('怪')"><span class="emoji">🐉</span><span><b>怪兽洞穴</b><br><small>综合挑战 · 智慧对决</small></span></button>
+<button class="world w6 ${state.crystals.length<4?'locked':''}" onclick="openMission('终')"><span class="emoji">🏰</span><span><b>水晶城堡</b><br><small>最终章节 · 拯救王子</small></span></button></div>
+<div class="quest"><strong>🎯 今日小目标</strong><p class="muted" style="margin:5px 0 0">完成一个汉字、一个数字、一个英语和一个逻辑挑战。答错也没关系，试一试就是勇敢！</p></div>
+<div class="btnrow"><button class="btn primary" onclick="openMission('字')">▶ 开始今天的冒险</button><button class="btn" onclick="storyPage()">📖 继续故事</button></div>`;
+updateHUD()}
+function storyPage(){
+$("#main").innerHTML=`<button class="back" onclick="home()">← 返回地图</button><div class="screen"><div class="missionHead"><div class="scene">👸🏻 🧚 🏰</div><h2>第一章：冰雾降临</h2><p>很久很久以前，在遥远的雪山之巅……</p></div><div class="storybox">胡渝宁公主住在一座闪闪发光的水晶城堡里。她善良、勇敢，最喜欢帮助朋友。一天清晨，冰雾怪兽突然出现，把四颗魔法水晶藏进了不同的王国。没有水晶，城堡的灯光渐渐熄灭，王子也被困在了高高的冰塔里。<br><br>魔法精灵露露飞来：“公主，只有集齐四颗智慧水晶，才能打开冰塔大门！”<br><br>公主握紧魔法棒：“我不害怕！让我们出发吧！”</div><div class="btnrow"><button class="btn gold" onclick="speak('我不害怕，让我们出发吧！')">🔊 听公主说</button><button class="btn primary" onclick="home()">出发冒险 →</button></div></div>`;
+}
+function openMission(type){
+if((type==="怪"||type==="终")&&state.crystals.length<4){modal("还差一点点哦","先完成四个学习王国的挑战，收集四颗水晶吧！","🗝️");return}
+if(type==="字")hanziGame();if(type==="数")numberGame();if(type==="英")englishGame();if(type==="逻")logicGame();if(type==="怪")monsterGame();if(type==="终")finalGame();
+}
+function header(scene,title,desc){return `<button class="back" onclick="home()">← 返回冒险地图</button><div class="missionHead"><div class="scene">${scene}</div><h2>${title}</h2><p>${desc}</p></div>`}
+function reward(key,crystal=false){state.stars++;if(!state.medals.includes(key))state.medals.push(key);if(crystal&&!state.crystals.includes(key))state.crystals.push(key);save();confetti()}
+function hanziGame(){
+let idx=state.seen.length%vocab.length,v=vocab[idx],opts=[v,...vocab.filter(x=>x[0]!==v[0]).slice((idx*3)%20,(idx*3)%20+3)];opts=opts.sort((a,b)=>((a[0].charCodeAt(0)+idx)%7)-((b[0].charCodeAt(0)+idx)%7));
+$("#main").innerHTML=header("📚 🌷 🐝","汉字花园 · 魔法识字","看一看汉字，听一听读音，再选出正确意思。")+`<div class="wordCard">${v[0]}</div><div class="hint">读一读：<b>${v[1]}</b>　例子：${v[2]}</div><div class="btnrow"><button class="btn" onclick="speak('${v[0]}')">🔊 听汉字</button><button class="btn" onclick="speak('${v[2]}')">🗣️ 听例子</button></div><div class="question">这个字和哪个意思最接近？</div><div class="answers">${opts.map(x=>`<button class="answer" onclick="checkHanzi(this,'${x[0]}','${v[0]}','${idx}')">${x[1]}</button>`).join("")}</div><div class="feedback" id="feedback"></div><div class="btnrow"><button class="btn primary" onclick="hanziGame()">换一个汉字 ↻</button></div><p class="hint">汉字学习卡：${idx+1} / ${vocab.length} · 认识后可反复复习</p>`;
+}
+function checkHanzi(el,a,b,idx){if(a===b){el.classList.add("good");reward("字",state.seen.length>=3);state.seen.push(+idx);say("答对啦！公主点亮了一朵识字花！");if(state.seen.length===4&&!state.crystals.includes("字")){state.crystals.push("字");save();setTimeout(()=>modal("汉字水晶获得！","你认识了好多汉字，汉字花园重新绽放！","🌸"),500)}else save();}else{el.classList.add("bad");say("再想一想哦！看看汉字卡片上的提示。")}}
+function numberGame(){
+let n=state.nlevel%8,a=[1,2,3,4,5,6,7,8][n],b=[1,1,2,2,3,3,4,1][n],sum=a+b,sub=n>=4,correct=sub?a-b:sum,emoji=["🍓","⭐","🍎","💎"][n%4],prompt=sub?`${a} 个${emoji}，拿走 ${b} 个，还剩几个？`:`${a} 个${emoji}，又来了 ${b} 个，一共有几个？`;
+let choices=[correct,Math.max(0,correct-1),correct+1,correct+2].sort((x,y)=>((x*3+n)%9)-((y*3+n)%9));
+$("#main").innerHTML=header("🔢 🐿️ 🌈","数字山谷 · 宝石计数","用手指一起数，找到正确答案！")+`<div class="question">${prompt}<span class="big">${emoji.repeat(a)} ${sub?"−":"＋"} ${emoji.repeat(b)}</span></div><div class="answers">${[...new Set(choices)].map(x=>`<button class="answer" onclick="checkNumber(this,${x},${correct})">${x}</button>`).join("")}</div><div class="feedback" id="feedback"></div><div class="btnrow"><button class="btn" onclick="speak('${prompt}')">🔊 听题目</button><button class="btn primary" onclick="numberGame()">换一道题 ↻</button></div><p class="hint">挑战 ${n+1} / 8 · 先数一数，再选择</p>`;
+}
+function checkNumber(el,x,c){if(x===c){el.classList.add("good");state.nlevel++;reward("数",state.nlevel>=4);say("太棒啦！数字精灵送来一颗星星！");if(state.nlevel===4&&!state.crystals.includes("数")){state.crystals.push("数");save();setTimeout(()=>modal("数字水晶获得！","你是数数小能手！","🔢"),500)}else save()}else{el.classList.add("bad");say("我们用手指再数一次，不着急！")}}
+function englishGame(){
+let d=english[state.elevel%english.length],others=english.filter(x=>x[0]!==d[0]).slice((state.elevel*2)%15,(state.elevel*2)%15+3),opts=[d,...others].sort((a,b)=>a[0].localeCompare(b[0]));
+$("#main").innerHTML=header("🦋 🌼 🐝","英语花园 · 单词魔法","先听英语发音，再找出对应的图片。")+`<div class="question">听一听，找一找！<span class="big">🎧</span><b style="font-size:25px">${d[0].toUpperCase()}</b><br><span class="muted">${d[2]}</span></div><div class="btnrow"><button class="btn gold" onclick="speak('${d[0]}','en-GB')">🔊 听英语发音</button></div><div class="answers">${opts.map(x=>`<button class="answer" onclick="checkEnglish(this,'${x[0]}','${d[0]}')"><span style="font-size:35px">${x[1]}</span><br><small>${x[2]}</small></button>`).join("")}</div><div class="feedback" id="feedback"></div><div class="btnrow"><button class="btn primary" onclick="englishGame()">下一个单词 →</button></div><p class="hint">单词 ${state.elevel+1} · 跟着读三遍，记得更牢哦！</p>`;
+}
+function checkEnglish(el,x,c){if(x===c){el.classList.add("good");state.elevel++;reward("英",state.elevel>=4);say("Wonderful！英语小精灵为你鼓掌！");if(state.elevel===4&&!state.crystals.includes("英")){state.crystals.push("英");save();setTimeout(()=>modal("英语水晶获得！","You are wonderful, 公主！","🦋"),500)}else save()}else{el.classList.add("bad");say("Try again！再听一次发音吧。")}}
+const logic=[
+{q:"红蓝红蓝，接下来是什么颜色？",seq:"🔴 🔵 🔴 🔵 ？",a:["🔴","🟡","🟢","⭐"],c:"🔴"},
+{q:"找出不属于水果的一项。",seq:"🍎 🍐 🍌 🚗",a:["🍎","🍐","🍌","🚗"],c:"🚗"},
+{q:"小兔子要找胡萝卜，哪一个在它前面？",seq:"🐰　🥕　🌳",a:["胡萝卜","大树","月亮","小船"],c:"胡萝卜"},
+{q:"三只小鸟又飞来两只，现在有几只？",seq:"🐦 🐦 🐦 + 🐦 🐦",a:["3只","4只","5只","6只"],c:"5只"},
+{q:"哪两个图形一样？",seq:"⭐ 🔺 ⭐ ❤️",a:["⭐ 和 ⭐","⭐ 和 🔺","🔺 和 ❤️","❤️ 和 ⭐"],c:"⭐ 和 ⭐"},
+{q:"天黑了，我们应该做什么？",seq:"🌙 🛏️",a:["睡觉","去游泳","吃冰淇淋","上学"],c:"睡觉"}
+];
+function logicGame(){let d=logic[state.ll%logic.length];$("#main").innerHTML=header("🧩 🗝️ 🦉","智慧城堡 · 逻辑谜题","仔细观察，动动小脑筋，帮精灵打开大门！")+`<div class="question">${d.q}<span class="big">${d.seq}</span></div><div class="answers">${d.a.map(x=>`<button class="answer" onclick="checkLogic(this,'${x}','${d.c}')">${x}</button>`).join("")}</div><div class="feedback" id="feedback"></div><div class="btnrow"><button class="btn" onclick="speak('${d.q}')">🔊 听题目</button><button class="btn primary" onclick="logicGame()">下一道谜题 →</button></div><p class="hint">智慧挑战 ${state.ll+1} · 观察图案、分类和生活常识</p>`}
+function checkLogic(el,x,c){if(x===c){el.classList.add("good");state.ll++;reward("逻",state.ll>=4);say("门开啦！你真是逻辑小侦探！");if(state.ll===4&&!state.crystals.includes("逻")){state.crystals.push("逻");save();setTimeout(()=>modal("智慧水晶获得！","你用聪明的小脑袋解开了谜题！","🧩"),500)}else save()}else{el.classList.add("bad");say("再观察一下线索，答案就在里面！")}}
+function monsterGame(){$("#main").innerHTML=header("🐉 🛡️ ❄️","怪兽洞穴 · 智慧对决","冰雾怪兽出现了！用你学会的知识让它变友善。")+`<div class="question"><span class="big">🐲</span>怪兽说：“如果你能答对我的三道题，我就把王子的钥匙还给你！”</div><div class="storybox">怪兽其实并不坏，只是太孤单了。公主决定用智慧和友善帮助它。</div><div class="btnrow"><button class="btn primary" onclick="monsterRound=0;monsterAsk()">接受挑战！⚔️</button></div>`}
+let monsterRound=0;
+function monsterAsk(){let q=[{q:"“雪”字是什么天气会看到的？",a:["下雪","晴天","刮风","彩虹"],c:"下雪"},{q:"2 + 3 等于多少？",a:["4","5","6","3"],c:"5"},{q:"英语 Star 是什么意思？",a:["月亮","星星","太阳","花"],c:"星星"}][monsterRound];$("#main").innerHTML=header("🐲 💫 🛡️","怪兽挑战 · 第 "+(monsterRound+1)+" 题","答对三题，怪兽就会成为你的朋友！")+`<div class="question"><span class="big">🐲</span>${q.q}</div><div class="answers">${q.a.map(x=>`<button class="answer" onclick="monsterAnswer(this,'${x}','${q.c}')">${x}</button>`).join("")}</div><div class="feedback" id="feedback"></div>`}
+function monsterAnswer(el,x,c){if(x===c){el.classList.add("good");monsterRound++;if(monsterRound===3){reward("怪");modal("怪兽变成朋友啦！","怪兽把城堡钥匙交给公主。你用知识和善良完成了冒险！","🐲");home()}else{say("答对啦！还有一题！");setTimeout(monsterAsk,600)}}else{el.classList.add("bad");say("别怕，再试一次！怪兽在等你。")}}
+function finalGame(){$("#main").innerHTML=header("🏰 👸🏻 🤴🏻","最终章节 · 唤醒水晶城堡","四颗水晶汇聚，最后的魔法即将发生！")+`<div class="storybox"><div style="font-size:55px;text-align:center">💎 💎 💎 💎</div>胡渝宁公主把四颗水晶放进城堡大门。冰雾慢慢散去，灯光重新亮起。王子走出冰塔，向公主行礼：“谢谢你，勇敢又聪明的公主！”<br><br>从此，王国每天都充满欢笑。公主获得了“智慧与勇气守护者”的称号！</div><div class="btnrow"><button class="btn gold" onclick="modal('恭喜胡渝宁公主！','你拯救了魔法王国！愿你每天都快乐学习、勇敢探索！','👑')">👑 完成大冒险</button><button class="btn" onclick="speak('恭喜胡渝宁公主，你拯救了魔法王国！')">🔊 听结局</button></div>`}
+function resetGame(){if(confirm("确定要重新开始吗？当前星星和勋章会清零。")){state={stars:0,crystals:[],medals:[],seen:[],nlevel:0,elevel:0,ll:0,story:0};save();home()}}
+updateHUD();home();
+</script></body></html>
